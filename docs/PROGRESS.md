@@ -61,8 +61,9 @@ Reprise après interruption : relire `MISSION.md`, ce fichier, puis `docs/COMPOR
 ## Phase 11 — Qualité, `check:launch`, RAPPORT.md
 
 ## 2026-12-04 — questionnaire client (D-052)
-- Questionnaire Tally publié : https://tally.so/r/EqQR24 (8 pages, 56 questions facultatives, réponses dans le tableau de bord Tally). Preuve : page publique HTTP 200, textes « Site Lys Sama », « Contacts et liens », « Commencer », « Merci Lys » présents.
+- Questionnaire Tally publié : https://tally.so/r/EqQR24 (d’abord 8 pages, 56 questions facultatives, réponses dans le tableau de bord Tally). Preuve : page publique HTTP 200, textes « Site Lys Sama », « Contacts et liens », « Commencer », « Merci Lys » présents.
 - Lien consigné en tête de `docs/A-FOURNIR-LYS.md`.
+- Révision : newsletter, domaine et liens des réseaux retirés ; 6 fiches projet (nom, présentation, photos, liens). 7 pages, 62 questions facultatives. Preuve : page publique HTTP 200, « Nom du projet 6 », « Photos du projet 1 », « 30 à 45 minutes » présents ; « Newsletter : comment », « Nom de domaine », « Facebook » absents.
 
 ## 2026-12-04 — articles retirés, formulaires, mise en ligne (D-051)
 Section articles retirée partout (menu, pied de page, accueil, studio, pages /journal → 404). Formulaires : libellés français et réponse directe à l’expéditeur ; newsletter traduite. Vérifié sans serveur local : `tsc` propre, `forms-payload.test.mjs` 2/2, aucune référence restante à /journal dans src (hors commentaires et textes inutilisés). Mise en ligne par la CLI Vercel, contrôle sur le site en ligne.

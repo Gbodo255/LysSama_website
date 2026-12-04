@@ -3,9 +3,11 @@
 Mis à jour le 2026-12-04 d'après le site en ligne (https://lys-sama.vercel.app). Tout peut arriver en vrac (un dossier,
 un document, des messages) : textes en clair, photos et vidéos en qualité d'origine, liens copiés tels quels.
 
-**Questionnaire à envoyer à Lys : https://tally.so/r/EqQR24** (Tally, 8 pages, toutes les questions facultatives,
-enregistrement pour reprendre plus tard). Il reprend les sections 1 à 8 ci-dessous ; les réponses arrivent dans le
-tableau de bord Tally du compte qui l'a créé (onglet « Submissions »). Fichiers : 10 Mo maximum chacun (offre gratuite).
+**Questionnaire à envoyer à Lys : https://tally.so/r/EqQR24** (Tally, 7 pages, toutes les questions facultatives,
+enregistrement pour reprendre plus tard). Il reprend les sections 1 à 6 ci-dessous, sauf les liens des réseaux (le
+propriétaire les a déjà) ; les projets y sont présentés par Lys (6 fiches : nom, présentation, photos, liens). Newsletter
+et domaine (sections 7 et 8) ne lui sont pas demandés. Les réponses arrivent dans le tableau de bord Tally du compte qui
+l'a créé (onglet « Submissions »). Fichiers : 10 Mo maximum chacun (offre gratuite).
 
 ## 1. Urgent : restes du modèle encore visibles en ligne
 - [ ] **Numéro WhatsApp pro** (+229…) : le lien « WhatsApp pro » (accueil, À propos, contact, projets) appelle encore le numéro américain du modèle. Je le transforme en lien wa.me.
