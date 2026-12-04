@@ -60,6 +60,10 @@ Reprise après interruption : relire `MISSION.md`, ce fichier, puis `docs/COMPOR
 ## Phase 10 — Revue indépendante
 ## Phase 11 — Qualité, `check:launch`, RAPPORT.md
 
+## 2026-12-04 — questionnaire : domaine et hébergement (D-053)
+- Page 7 « Domaine et hébergement » ajoutée au questionnaire https://tally.so/r/EqQR24 (8 pages) : choix du domaine (lys-sama.com ou préférence), coût Hostinger Premium 1 an / 3 ans, prête à payer, budget annuel, remarques. Prix relevés dans le panier Hostinger le jour même ; disponibilité du domaine vérifiée par RDAP.
+- Preuve : page publique HTTP 200, « Nom de domaine et hébergement », « lys-sama.com vous convient », « 23,88 », « 129,50 », « Êtes-vous prête à payer », « Budget par an », « 8. Mentions légales » présents.
+
 ## 2026-12-04 — questionnaire client (D-052)
 - Questionnaire Tally publié : https://tally.so/r/EqQR24 (d’abord 8 pages, 56 questions facultatives, réponses dans le tableau de bord Tally). Preuve : page publique HTTP 200, textes « Site Lys Sama », « Contacts et liens », « Commencer », « Merci Lys » présents.
 - Lien consigné en tête de `docs/A-FOURNIR-LYS.md`.

@@ -3,10 +3,11 @@
 Mis à jour le 2026-12-04 d'après le site en ligne (https://lys-sama.vercel.app). Tout peut arriver en vrac (un dossier,
 un document, des messages) : textes en clair, photos et vidéos en qualité d'origine, liens copiés tels quels.
 
-**Questionnaire à envoyer à Lys : https://tally.so/r/EqQR24** (Tally, 7 pages, toutes les questions facultatives,
+**Questionnaire à envoyer à Lys : https://tally.so/r/EqQR24** (Tally, 8 pages, toutes les questions facultatives,
 enregistrement pour reprendre plus tard). Il reprend les sections 1 à 6 ci-dessous, sauf les liens des réseaux (le
-propriétaire les a déjà) ; les projets y sont présentés par Lys (6 fiches : nom, présentation, photos, liens). Newsletter
-et domaine (sections 7 et 8) ne lui sont pas demandés. Les réponses arrivent dans le tableau de bord Tally du compte qui
+propriétaire les a déjà) ; les projets y sont présentés par Lys (6 fiches : nom, présentation, photos, liens). Page 7 :
+nom de domaine (lys-sama.com ou sa préférence), coût Hostinger sur 1 an et 3 ans, est-elle prête à payer, budget annuel
+(D-053). La newsletter (section 7) ne lui est pas demandée. Les réponses arrivent dans le tableau de bord Tally du compte qui
 l'a créé (onglet « Submissions »). Fichiers : 10 Mo maximum chacun (offre gratuite).
 
 ## 1. Urgent : restes du modèle encore visibles en ligne
@@ -53,7 +54,7 @@ l'a créé (onglet « Submissions »). Fichiers : 10 Mo maximum chacun (offre gr
 - [ ] Rythme annoncé « de temps en temps » : à garder ou préciser.
 
 ## 8. Nom de domaine et mise en ligne finale
-- [ ] **Nom de domaine** souhaité (ex. lyssama.com, lyssama.bj), acheté à son nom ; je donne les réglages DNS et je le branche sur Vercel.
+- [ ] **Nom de domaine** souhaité, acheté à son nom (lys-sama.com libre le 2026-12-04, lyssama.com pris) ; demandé dans le questionnaire avec le coût Hostinger Premium : 23,88 € HT pour 1 an, 129,50 € HT pour 3 ans (D-053).
 - [ ] E-mail pro : garder melyssa.kekelipro@gmail.com, ou une adresse sur le domaine (contact@…).
 - [ ] **Feu vert Google** : aujourd'hui toutes les pages sont marquées « noindex » (invisibles sur Google), à lever quand les contenus sont validés.
 - [ ] Sécurité : activer la double authentification sur le compte Vercel (recommandé par Vercel).
