@@ -50,7 +50,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg",
       "original": "https://framerusercontent.com/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg",
-      "alt": "Gros plan de lèvres rouges brillantes",
+      "alt": "Deux invitées posant ensemble au Royal Fashion Event",
       "width": 1501,
       "height": 1047
     },
@@ -87,7 +87,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg",
       "original": "https://framerusercontent.com/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg",
-      "alt": "Silhouette en noir et blanc encadrée par des mains tendues",
+      "alt": "Intervenante au micro, assise dans un fauteuil rouge",
       "width": 904,
       "height": 1200
     },
@@ -124,7 +124,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg",
       "original": "https://framerusercontent.com/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg",
-      "alt": "Cheval noir portant une guirlande de fleurs dans un champ",
+      "alt": "Lys Sama posant entre deux vidéastes accrédités au FInAB",
       "width": 2040,
       "height": 1148
     },
@@ -161,7 +161,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg",
       "original": "https://framerusercontent.com/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg",
-      "alt": "Main chromée tendue près d’un halo de lumière arc-en-ciel",
+      "alt": "Jeune femme en gilet ajouré violet et jupe en jean dégradé dans un jardin",
       "width": 1537,
       "height": 2041
     },
@@ -198,7 +198,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/k15t4NH13VUuxLJcDCP4aIums.jpg",
       "original": "https://framerusercontent.com/images/k15t4NH13VUuxLJcDCP4aIums.jpg",
-      "alt": "Silhouette en capuche blanche assise en tailleur, une lumière rouge sur les yeux",
+      "alt": "Invitée au bonnet en crochet sur un plateau aux néons verts",
       "width": 1278,
       "height": 1148
     },
@@ -235,7 +235,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/3WFEUak51uY8vHBvH8hhaIvI.jpg",
       "original": "https://framerusercontent.com/images/3WFEUak51uY8vHBvH8hhaIvI.jpg",
-      "alt": "Femme en tenue blanche marchant avec un sac à main devant un mur blanc",
+      "alt": "Intervenante souriante lors du talk « Ta santé, ton choix »",
       "width": 901,
       "height": 1148
     },
@@ -272,7 +272,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/1I2rFExVypdmLtMAuiNjBMIHg.jpg",
       "original": "https://framerusercontent.com/images/1I2rFExVypdmLtMAuiNjBMIHg.jpg",
-      "alt": "Femme penchée hors d’une voiture ancienne à la montagne",
+      "alt": "Mannequin de dos en corset de pagne bleu, regard par-dessus l’épaule",
       "width": 1632,
       "height": 2040
     },
@@ -309,7 +309,7 @@ export const articles = [
     "mainImage": {
       "src": "/assets/images/2eiFPxAgnGHeZbpcEWbmMREckg.jpg",
       "original": "https://framerusercontent.com/images/2eiFPxAgnGHeZbpcEWbmMREckg.jpg",
-      "alt": "Fleur colorée floue sur fond gris",
+      "alt": "Deux amies souriantes, gâteau et boisson à la main",
       "width": 1360,
       "height": 2040
     },

@@ -27,7 +27,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/uQzt05iescwLlC6DKg4M1qwR6o.jpg",
       "width": 2400,
       "height": 1350,
-      "alt": "Gros plan d’un mannequin aux lunettes de soleil enveloppantes couvertes de gouttes d’eau"
+      "alt": "Lys Sama en chemise de satin verte et jupe en jean devant un mur de wax"
     },
     "showVideo": true,
     "videoFile": {
@@ -70,14 +70,14 @@ export const projects = [
       "original": "https://framerusercontent.com/images/h3icUTnWizQdQsVQGnkVb5Z3l8o.jpg",
       "width": 1440,
       "height": 1800,
-      "alt": "Mannequin aux lunettes de soleil argentées, cheveux mouillés"
+      "alt": "Lys Sama sur le tapis rouge du FInAB, en vert et jean"
     },
     "image3": {
       "src": "/assets/images/0WiQ2gVQdA7SXFYMVwJfrQjc6sc.jpg",
       "original": "https://framerusercontent.com/images/0WiQ2gVQdA7SXFYMVwJfrQjc6sc.jpg",
       "width": 1440,
       "height": 1800,
-      "alt": "Mannequin aux lunettes enveloppantes, de l’eau jaillissant autour de son visage"
+      "alt": "Lys Sama consultant son téléphone, coiffée d’un calot"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "Sur le podium. Puis sur TikTok.",
@@ -91,7 +91,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/LhL3rQBqjBSuTVI4j8fZ98TMz8.jpg",
           "width": 1600,
           "height": 1070,
-          "alt": "Pile de cartons d’expédition kraft sur une surface blanche"
+          "alt": "Lys Sama en pied devant des tissus wax colorés"
         }
       },
       {
@@ -101,7 +101,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/cjIzGb0vpxH9qirVkdq3Jxwew.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Vue de dessus de rangées de cartons kraft"
+          "alt": "Lys Sama en haut vert et jupe en jean, mains sur les hanches"
         }
       },
       {
@@ -111,7 +111,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/29UyMzSDohFSQILssUMmUdYWbrc.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Cartons kraft éparpillés sur un sol blanc"
+          "alt": "Lys Sama posant avec un photographe au FInAB"
         }
       },
       {
@@ -121,7 +121,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/7rrGQ6Ge1y1mkQ6b5OhhcbQqCrA.jpg",
           "width": 1600,
           "height": 1070,
-          "alt": "Trois grands cartons kraft alignés"
+          "alt": "Lys Sama aux côtés d’un vidéaste accrédité au FInAB"
         }
       }
     ],
@@ -190,7 +190,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/7lmRyzySl3tRUJAR0FTAuBtPBtM.jpg",
       "width": 2040,
       "height": 1148,
-      "alt": "Mannequin appliquant une crème sur sa joue devant un fond clair"
+      "alt": "Invitée en hijab et robe imprimée au Royal Fashion Event"
     },
     "showVideo": false,
     "videoFile": null,
@@ -230,14 +230,14 @@ export const projects = [
       "original": "https://framerusercontent.com/images/zZkUNfhYvO9rkG9BUPcqRnwaES4.jpg",
       "width": 1600,
       "height": 1070,
-      "alt": "Boîtes d’emballage noires empilées, imprimées 006"
+      "alt": "Détail d’une robe imprimée turquoise près d’une chaise dorée"
     },
     "image3": {
       "src": "/assets/images/AkfkAZg7VDUSHERrsXGu1ocBVLw.jpg",
       "original": "https://framerusercontent.com/images/AkfkAZg7VDUSHERrsXGu1ocBVLw.jpg",
       "width": 2040,
       "height": 1365,
-      "alt": "Flacon pompe noir posé sur des pierres sombres"
+      "alt": "Invitée en hijab de profil, entourée de photographes"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "Le look d’abord. Le créateur toujours.",
@@ -251,7 +251,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/GcvKkDO27IsRDlJfH0UVKmmgzcs.jpg",
           "width": 1800,
           "height": 1350,
-          "alt": "Flacon noir couché sur des pierres sombres"
+          "alt": "Deux invitées posant ensemble, robe imprimée et ensemble orange"
         }
       },
       {
@@ -261,7 +261,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/aV7Bvg4B8UKAz38yRHkjPEmiQYo.jpg",
           "width": 1800,
           "height": 1350,
-          "alt": "Pot cosmétique noir sur une pierre dans une brume légère"
+          "alt": "Invitée en robe sirène sur le tapis rouge du Royal Fashion Event"
         }
       },
       {
@@ -271,7 +271,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/IF3nI7pZx5dx9jaOz7RrjwLDWSE.jpg",
           "width": 1800,
           "height": 1350,
-          "alt": "Petit pot noir parmi des pierres sombres et des fleurs séchées"
+          "alt": "Invitée en hijab aux boucles d’oreilles dorées, en coulisses"
         }
       },
       {
@@ -281,7 +281,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/BwJuRkmVii0M79EIpuKU7pMF2k.jpg",
           "width": 1800,
           "height": 1350,
-          "alt": "Flacon compte-gouttes noir sur des pierres sombres"
+          "alt": "Invitée en hijab et robe sirène imprimée devant le mur du Royal Fashion Event"
         }
       }
     ],
@@ -361,7 +361,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/NuuceAGvddP5JL0LEhEjp8bdnM.jpg",
       "width": 1152,
       "height": 1440,
-      "alt": "Coureur en veste de pluie rouge et casquette noire sur une côte brumeuse"
+      "alt": "Lys Sama au micro, béret en jean et téléphone en main"
     },
     "showVideo": true,
     "videoFile": {
@@ -404,14 +404,14 @@ export const projects = [
       "original": "https://framerusercontent.com/images/TWooaK1PsmP1qXlywA1eIbMcKs.jpg",
       "width": 1800,
       "height": 1356,
-      "alt": "Homme en doudoune blanche, flou de mouvement autour de lui"
+      "alt": "Animatrice au micro ajustant son foulard rayé"
     },
     "image3": {
       "src": "/assets/images/2l2yYUNhrZuSLH81bcy3HzmFhA.jpg",
       "original": "https://framerusercontent.com/images/2l2yYUNhrZuSLH81bcy3HzmFhA.jpg",
       "width": 1800,
       "height": 1356,
-      "alt": "Homme en doudoune blanche entouré de tissu tourbillonnant"
+      "alt": "Animatrice souriante au micro, maillot « Cotonou City »"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "Franc-parler, sans filtre.",
@@ -425,7 +425,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/uYLuy42TqqjASzD3H8fhGGMwWok.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Téléphone posé contre un mur affichant une affiche rouge et blanche"
+          "alt": "Animatrice au micro face à la caméra, rideau violet"
         }
       },
       {
@@ -435,7 +435,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/6nQxdCnqBlCbBOZC10XrYQvlq8.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Écran d’ordinateur affichant une affiche noir et blanc au texte rouge"
+          "alt": "Animatrice à lunettes au micro, rideau violet"
         }
       },
       {
@@ -445,7 +445,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/RkznuFvbN0ALlDcHmuky94YkT0.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Ordinateur portable et téléphone affichant l’affiche de la campagne"
+          "alt": "Animatrice au micro, regard baissé, foulard rayé"
         }
       },
       {
@@ -455,7 +455,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/B5jitr5HBvgcH1U5u21XIHsAs.webp",
           "width": 1600,
           "height": 1070,
-          "alt": "Bureau avec écran, clavier et souris affichant l’affiche"
+          "alt": "Animatrice consultant ses notes au micro"
         }
       }
     ],
@@ -524,7 +524,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/r7Srjn5YojuM8eQrAW1Mlzsb4.jpg",
       "width": 2400,
       "height": 1350,
-      "alt": "Gros plan d’une joueuse de tennis tressée regardant par-dessus sa raquette"
+      "alt": "Mannequin en bustier de pagne bleu et jupe à écailles, en studio"
     },
     "showVideo": false,
     "videoFile": null,
@@ -568,21 +568,21 @@ export const projects = [
       "original": "https://framerusercontent.com/images/hm4zWE7UjPJyIilngXJFvImwCsI.jpg",
       "width": 2400,
       "height": 1597,
-      "alt": "Joueuse de tennis allongée sur un court bleu parmi des balles, raquette en main"
+      "alt": "Duo de mannequins en pagne bleu, épaule contre épaule"
     },
     "image2": {
       "src": "/assets/images/pwrWsR60wFQDNk9bGB1AIhga3fw.jpg",
       "original": "https://framerusercontent.com/images/pwrWsR60wFQDNk9bGB1AIhga3fw.jpg",
       "width": 2400,
       "height": 3000,
-      "alt": "Joueuse de tennis en sweat bleu allongée sur le court, entourée de balles"
+      "alt": "Mannequin en bustier de pagne bleu, main près du visage"
     },
     "image3": {
       "src": "/assets/images/fg1lKx6Ci7azevbzMDWHd33Zfto.jpg",
       "original": "https://framerusercontent.com/images/fg1lKx6Ci7azevbzMDWHd33Zfto.jpg",
       "width": 2400,
       "height": 3000,
-      "alt": "Joueuse de tennis à visière allongée sur le court, tendant la main vers l’objectif"
+      "alt": "Mannequin en pagne bleu, bras levé, grimace joueuse"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "Une trend, une communauté.",
@@ -596,7 +596,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/cJxBUFwi5GJiHGsZCRFfssKds.jpg",
           "width": 2400,
           "height": 1597,
-          "alt": "Joueuse de tennis allongée sur un court bleu, des balles autour d’elle"
+          "alt": "Mannequin photographiant son partenaire assis au sol"
         }
       },
       {
@@ -606,7 +606,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/ZMqKjTmOjhzdHKOz95Ud1hCkkyE.jpg",
           "width": 1920,
           "height": 1863,
-          "alt": "Joueuse de tennis vue à travers une raquette, des balles au-dessus"
+          "alt": "Trois mannequins de dos en tenues de pagne lacées"
         }
       },
       {
@@ -616,7 +616,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/bOH8872QbdPSBh4K65q20cz7wJM.jpg",
           "width": 2400,
           "height": 3607,
-          "alt": "Joueuse de tennis en sweat bleu assise au bord du court"
+          "alt": "Duo de mannequins en tenues de pagne assorties, en pied"
         }
       }
     ],
@@ -696,7 +696,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/KAdttoufdbmENPnQbvgvJksBwm4.jpg",
       "width": 2040,
       "height": 1148,
-      "alt": "Athlète laçant des chaussures orange et blanches sur une piste"
+      "alt": "Vidéaste riant entre des stabilisateurs de caméra, en coulisses"
     },
     "showVideo": false,
     "videoFile": null,
@@ -740,21 +740,21 @@ export const projects = [
       "original": "https://framerusercontent.com/images/uuHYE7vgUVx4UIn6HdeHEtH4TOY.jpg",
       "width": 1800,
       "height": 1500,
-      "alt": "Joueur de basket en blouson universitaire et chaussettes à damier, accroupi avec un ballon sur fond rouge"
+      "alt": "Jeune femme filmant avec son téléphone au cœur du public"
     },
     "image2": {
       "src": "/assets/images/mdsEuPaeYjfpZmPN0NdSKpCL4.jpg",
       "original": "https://framerusercontent.com/images/mdsEuPaeYjfpZmPN0NdSKpCL4.jpg",
       "width": 1350,
       "height": 1800,
-      "alt": "Joueur de basket en maillot à motifs et short en jean posant sur fond rouge"
+      "alt": "Jeune femme debout au milieu du public d’un événement"
     },
     "image3": {
       "src": "/assets/images/2TVTG9dQO7LJ72x2VIUn7VzLV4.jpg",
       "original": "https://framerusercontent.com/images/2TVTG9dQO7LJ72x2VIUn7VzLV4.jpg",
       "width": 1350,
       "height": 1800,
-      "alt": "Joueur de basket en bomber noir, agenouillé près d’un ballon sur fond rouge"
+      "alt": "Spectatrice consultant son téléphone dans la foule"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "Rire, plutôt que tout lisser.",
@@ -768,7 +768,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/hm8br9ppRM8ERCQpuw5WVS7bY.jpg",
           "width": 1350,
           "height": 1800,
-          "alt": "Joueur de basket en maillot à motifs tendant la main vers l’objectif sur fond rouge"
+          "alt": "Invitée assise sur un plateau aux néons verts, sourire en coin"
         }
       },
       {
@@ -778,7 +778,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/vYkZKfVlTI2OpUJtQqk7JUKF8.jpg",
           "width": 1350,
           "height": 1800,
-          "alt": "Joueur de basket accroupi, mains tendues, sur fond rouge"
+          "alt": "Invitée riant sur un plateau aux néons verts"
         }
       },
       {
@@ -788,7 +788,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/ZqBtGmrGoovwEbANFKk2HODU0PA.jpg",
           "width": 1350,
           "height": 1800,
-          "alt": "Joueur de basket agenouillé et souriant sur fond rouge"
+          "alt": "Invitée sur une chaise blanche, plateau aux néons verts"
         }
       },
       {
@@ -798,7 +798,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/WzkIu8sGLZztBhJ1gSBTrWwzI.jpg",
           "width": 1800,
           "height": 1500,
-          "alt": "Joueur de basket en blouson universitaire tenant un ballon sur fond rouge"
+          "alt": "Lys Sama aux tresses cuivrées, téléphone en main dans la foule"
         }
       },
       {
@@ -808,7 +808,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/C6bwpul41clWAlGAceZHD1HQPjA.jpg",
           "width": 1440,
           "height": 1800,
-          "alt": "Joueur de basket en bomber noir assis sur fond rouge"
+          "alt": "Public assis et attentif lors d’un événement"
         }
       },
       {
@@ -818,7 +818,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/lRjUmmTomkvk0AJhRiaKSHsNU.jpg",
           "width": 1350,
           "height": 1800,
-          "alt": "Joueur de basket accroupi en bomber et chaussettes à damier sur fond rouge"
+          "alt": "Invitée assise sur un plateau aux néons verts, mains croisées"
         }
       }
     ],
@@ -887,7 +887,7 @@ export const projects = [
       "original": "https://framerusercontent.com/images/mDP6cFLJa8AkD35JWeKaC5TpHA.jpg",
       "width": 2040,
       "height": 1148,
-      "alt": "Athlète souriante en débardeur noir après l’effort"
+      "alt": "Lys Sama souriante sous un béret en jean, lumière violette"
     },
     "showVideo": false,
     "videoFile": null,
@@ -931,21 +931,21 @@ export const projects = [
       "original": "https://framerusercontent.com/images/vnm9m0Uei6UhjZqXwDd1J8XX77c.jpg",
       "width": 1800,
       "height": 1344,
-      "alt": "Close-up of an athlete's arm gripping a rowing machine handle"
+      "alt": "Lys Sama adjusting her denim beret, head lowered"
     },
     "image2": {
       "src": "/assets/images/OTjft5MCpe1ZIm83rHxbvtd91Is.jpg",
       "original": "https://framerusercontent.com/images/OTjft5MCpe1ZIm83rHxbvtd91Is.jpg",
       "width": 1344,
       "height": 1800,
-      "alt": "Poignet levé portant une montre connectée noire sur un ciel pâle"
+      "alt": "Portrait de Lys Sama en béret en jean, lumière violette et verte"
     },
     "image3": {
       "src": "/assets/images/SG02Z58TlwLtrf5kZ1Ovewhv78.jpg",
       "original": "https://framerusercontent.com/images/SG02Z58TlwLtrf5kZ1Ovewhv78.jpg",
       "width": 1344,
       "height": 1800,
-      "alt": "Montre connectée au poignet dans une lumière douce"
+      "alt": "Lys Sama souriante, béret en jean et tresses cuivrées"
     },
     "sectionLabel2": "La démarche",
     "bigText2": "L’art, au cœur du regard.",
@@ -959,7 +959,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/twFq2C702WAlYFgUMOigfzXxmc.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Athlète en gainage latéral au lever du soleil"
+          "alt": "Jeune femme en gilet ajouré violet, mains jointes, dans un jardin"
         }
       },
       {
@@ -969,7 +969,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/Qrq41RDwWjYez6cdKCt0QDIqRQw.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Athlète s’entraînant sur un reformer"
+          "alt": "Jeune femme en gilet ajouré violet dans une allée de jardin"
         }
       },
       {
@@ -979,7 +979,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/ADEYBq7Wf4XmgvtnCjS0GtpFhY.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Silhouette d’une athlète agenouillée sur un reformer"
+          "alt": "Lys Sama riant sous un béret en jean"
         }
       },
       {
@@ -989,7 +989,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/xrmKRvB9dpGe31Rj3chvWIsGjo.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Sac de sport noir, carnet et casque posés sur une table"
+          "alt": "Jeune femme assise dans un fauteuil en rotin lors d’une discussion"
         }
       },
       {
@@ -999,7 +999,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/eXa2q6JhWPIKKCjgvGkAgj0CckI.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Kettlebells et haltères noirs sur un socle noir"
+          "alt": "Intervenante au micro sur un canapé bleu lors d’un talk"
         }
       },
       {
@@ -1009,7 +1009,7 @@ export const projects = [
           "original": "https://framerusercontent.com/images/8DdK1PW6D47U4dZVHY3BzUAsiQ.jpg",
           "width": 1344,
           "height": 1800,
-          "alt": "Poids noirs rangés sur une étagère flottante"
+          "alt": "Lys Sama en béret en jean, regard vers l’objectif"
         }
       }
     ],

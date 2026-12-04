@@ -60,6 +60,9 @@ Reprise après interruption : relire `MISSION.md`, ce fichier, puis `docs/COMPOR
 ## Phase 10 — Revue indépendante
 ## Phase 11 — Qualité, `check:launch`, RAPPORT.md
 
+## 2026-12-04 — photos du propriétaire (D-050)
+89 images et 5 vidéos du modèle remplacées par les photos de Lys (`node scripts/rewrite/photos.mjs`, sources dans « Telegram Desktop », vidéos régénérées par le script). Vérifié : planches de recadrage avec cadres mesurés, 1ʳᵉ image de chaque vidéo = affiche, build statique, 19 pages × 1440/810/390 sans image cassée ni vidéo en erreur, captures accueil/studio/FInAB/journal/contact. À confirmer par le propriétaire : identification de Lys sur les photos, 9 photos non utilisées (doublons).
+
 ## 2026-11-23 — charte visuelle de Lys Sama (D-042)
 Charte appliquée (D-042) puis retouches du propriétaire (D-043, D-044). Construit et vérifié en local (http://localhost:4173, accueil : préchargeur, haut de page, carte portrait, réseaux du pied de page). Non vérifié : autres pages, mobile. Liens Facebook/WhatsApp à fournir (rg a-fournir).
 

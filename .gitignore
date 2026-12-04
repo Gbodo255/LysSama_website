@@ -30,3 +30,4 @@ reference/geometry/
 
 # Liaison locale au projet Vercel
 .vercel/
+.cache/

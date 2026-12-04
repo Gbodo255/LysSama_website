@@ -27,14 +27,14 @@ export const studioCulture = {
       original: 'https://framerusercontent.com/images/nSbtH034kMtV4RIIQvLQWKUqNE.jpg',
       width: 1920,
       height: 2560,
-      alt: "Photo en noir et blanc d’une équipe posant ensemble",
+      alt: "Détail d’une robe imprimée turquoise et brune",
     },
     {
-      src: '/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.png',
-      original: 'https://framerusercontent.com/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.png',
+      src: '/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.jpg',
+      original: 'https://framerusercontent.com/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.jpg',
       width: 1920,
       height: 1280,
-      alt: "Photo en noir et blanc d’une partie de baby-foot",
+      alt: "Photo en noir et blanc d’une main tenant un téléphone pendant un concert",
     },
   ],
   // indentation : span de 26 espaces ; « own name on. » est dans un span séparé dans l'original

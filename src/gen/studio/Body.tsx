@@ -455,14 +455,14 @@ export function Body() {
                       <SV c="ssr-variant hidden-n4shxz" show={["desktop","tablet"]}>
                         <InView as="div" fx={{"enter":{"opacity":0,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":-20,"y":0},"transition":{"delay":0.4,"duration":0.85,"ease":[0.215,0.61,0.355,1],"type":"tween"},"once":true,"threshold":0,"target":1}} className="framer-1jz2epk" data-framer-name="2" id="1jz2epk" style={{ "willChange": "transform", "opacity": "0", "transform": "translateX(-20px)" }}>
                           <div style={{ "position": "absolute", "borderRadius": "inherit", "cornerShape": "inherit", "top": "0", "right": "0", "bottom": "0", "left": "0" }} data-framer-background-image-wrapper="true">
-                            <img decoding="async" width={1920} height={1280} src="/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.png" alt={T[45]} style={{ "display": "block", "width": "100%", "height": "100%", "borderRadius": "inherit", "cornerShape": "inherit", "objectPosition": "center", "objectFit": "cover" }} />
+                            <img decoding="async" width={1920} height={1280} src="/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.jpg" alt={T[45]} style={{ "display": "block", "width": "100%", "height": "100%", "borderRadius": "inherit", "cornerShape": "inherit", "objectPosition": "center", "objectFit": "cover" }} />
                           </div>
                         </InView>
                       </SV>
                       <SV c="ssr-variant hidden-o8ajoo hidden-ynarf2" show={["phone"]}>
                         <InView as="div" fx={{"enter":{"opacity":0,"rotate":0,"rotateX":0,"rotateY":0,"scale":1,"skewX":0,"skewY":0,"x":-20,"y":0},"transition":{"delay":0.4,"duration":0.85,"ease":[0.215,0.61,0.355,1],"type":"tween"},"once":true,"threshold":0,"target":1}} className="framer-1jz2epk" data-framer-name="2" id="1jz2epk" style={{ "willChange": "transform", "opacity": "0", "transform": "translateX(-20px)" }}>
                           <div style={{ "position": "absolute", "borderRadius": "inherit", "cornerShape": "inherit", "top": "0", "right": "0", "bottom": "0", "left": "0" }} data-framer-background-image-wrapper="true">
-                            <img decoding="async" width={1920} height={1280} src="/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.png" alt={T[46]} style={{ "display": "block", "width": "100%", "height": "100%", "borderRadius": "inherit", "cornerShape": "inherit", "objectPosition": "center", "objectFit": "cover" }} />
+                            <img decoding="async" width={1920} height={1280} src="/assets/images/0d8RfpcfGGwdXWT0Qp7kuUbdgo.jpg" alt={T[46]} style={{ "display": "block", "width": "100%", "height": "100%", "borderRadius": "inherit", "cornerShape": "inherit", "objectPosition": "center", "objectFit": "cover" }} />
                           </div>
                         </InView>
                       </SV>
