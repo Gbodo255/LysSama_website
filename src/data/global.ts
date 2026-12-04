@@ -62,16 +62,11 @@ export const NAV = {
     {
       "label": "À propos",
       "href": "/studio"
-    },
-    {
-      "label": "Journal",
-      "href": "/journal"
     }
   ],
   "pageBarLinks": [
     "/projects",
-    "/studio",
-    "/journal"
+    "/studio"
   ],
   "establishedTag": " LYS SAMA ゆめ",
   "contactLabel": "let's talk",
@@ -96,7 +91,7 @@ export const FOOTER = {
   "newsletter": {
     "intro": [
       {
-        "text": "                      A LETTER, ONCE A MONTH. ",
+        "text": "                      UNE LETTRE, DE TEMPS EN TEMPS. ",
         "tone": "dark"
       },
       {
@@ -104,24 +99,24 @@ export const FOOTER = {
         "tone": "muted"
       },
       {
-        "text": " No filler. SUBSCRIBE BELOW.",
+        "text": " Rien de superflu. INSCRIS-TOI CI-DESSOUS.",
         "tone": "dark"
       }
     ],
     "input": {
       "type": "email",
       "name": "Email",
-      "placeholder": "Enter your email",
+      "placeholder": "Ton e-mail",
       "required": true
     },
     "button": {
       "label": "Je m’inscris",
-      "error": "Error, Try Again"
+      "error": "Erreur, réessaie"
     },
     "consent": {
       "name": "Agreed to terms / privacy",
       "required": true,
-      "before": "By signing up, you’re agreeing to our ",
+      "before": "En t’inscrivant, tu acceptes notre ",
       "linkLabel": "politique de confidentialité.",
       "href": "/privacy-policy"
     },
@@ -218,21 +213,6 @@ export const PAGE_META = {
     "ogImageLocal": "/assets/images/NgND3aThhFzx3wouexK6EF7Wm4.jpg",
     "twitterCard": "summary_large_image",
     "twitterTitle": "À propos — Lys Sama",
-    "twitterDescription": "Lys Sama est créatrice de contenu et stratège digitale à Cotonou. Elle met en lumière la mode béninoise et la culture africaine.",
-    "twitterImage": "https://framerusercontent.com/images/NgND3aThhFzx3wouexK6EF7Wm4.jpg",
-    "robots": "noindex, nofollow"
-  },
-  "/journal": {
-    "title": "Journal — Lys Sama",
-    "description": "Lys Sama est créatrice de contenu et stratège digitale à Cotonou. Elle met en lumière la mode béninoise et la culture africaine.",
-    "canonical": "/journal",
-    "ogType": "website",
-    "ogTitle": "Journal — Lys Sama",
-    "ogDescription": "Lys Sama est créatrice de contenu et stratège digitale à Cotonou. Elle met en lumière la mode béninoise et la culture africaine.",
-    "ogImage": "https://framerusercontent.com/images/NgND3aThhFzx3wouexK6EF7Wm4.jpg",
-    "ogImageLocal": "/assets/images/NgND3aThhFzx3wouexK6EF7Wm4.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Journal — Lys Sama",
     "twitterDescription": "Lys Sama est créatrice de contenu et stratège digitale à Cotonou. Elle met en lumière la mode béninoise et la culture africaine.",
     "twitterImage": "https://framerusercontent.com/images/NgND3aThhFzx3wouexK6EF7Wm4.jpg",
     "robots": "noindex, nofollow"
@@ -340,126 +320,6 @@ export const PAGE_META = {
     "twitterTitle": "ゆめ — Lys Sama",
     "twitterDescription": "Rose fanée, sirène et ゆめ : l’art et la culture otaku qui signent l’univers de Lys.",
     "twitterImage": "https://framerusercontent.com/images/mDP6cFLJa8AkD35JWeKaC5TpHA.jpg?width=2040&height=1148",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/fewer-projects-more-attention": {
-    "title": "Porter les créateurs de Cotonou — Lys Sama",
-    "description": "Pourquoi je porte les looks des stylistes de Cotonou, et ce que ça change pour eux.",
-    "canonical": "/journal/fewer-projects-more-attention",
-    "ogType": "website",
-    "ogTitle": "Porter les créateurs de Cotonou — Lys Sama",
-    "ogDescription": "Pourquoi je porte les looks des stylistes de Cotonou, et ce que ça change pour eux.",
-    "ogImage": "https://framerusercontent.com/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg?width=1501&height=1047",
-    "ogImageLocal": "/assets/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Porter les créateurs de Cotonou — Lys Sama",
-    "twitterDescription": "Pourquoi je porte les looks des stylistes de Cotonou, et ce que ça change pour eux.",
-    "twitterImage": "https://framerusercontent.com/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg?width=1501&height=1047",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/awards-dont-build-brands": {
-    "title": "Une initiale n’est pas une marque — Lys Sama",
-    "description": "Tissus imprimés d’initiales vendus comme des « marques » : mon avis sur la copie dans la mode.",
-    "canonical": "/journal/awards-dont-build-brands",
-    "ogType": "website",
-    "ogTitle": "Une initiale n’est pas une marque — Lys Sama",
-    "ogDescription": "Tissus imprimés d’initiales vendus comme des « marques » : mon avis sur la copie dans la mode.",
-    "ogImage": "https://framerusercontent.com/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg?width=904&height=1200",
-    "ogImageLocal": "/assets/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Une initiale n’est pas une marque — Lys Sama",
-    "twitterDescription": "Tissus imprimés d’initiales vendus comme des « marques » : mon avis sur la copie dans la mode.",
-    "twitterImage": "https://framerusercontent.com/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg?width=904&height=1200",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/why-we-quote-fixed": {
-    "title": "Muse au FInAB 2026 — Lys Sama",
-    "description": "Muse du styliste Kisito Kora pour la première FInAB Fashion Week, à Cotonou.",
-    "canonical": "/journal/why-we-quote-fixed",
-    "ogType": "website",
-    "ogTitle": "Muse au FInAB 2026 — Lys Sama",
-    "ogDescription": "Muse du styliste Kisito Kora pour la première FInAB Fashion Week, à Cotonou.",
-    "ogImage": "https://framerusercontent.com/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg?width=2040&height=1148",
-    "ogImageLocal": "/assets/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Muse au FInAB 2026 — Lys Sama",
-    "twitterDescription": "Muse du styliste Kisito Kora pour la première FInAB Fashion Week, à Cotonou.",
-    "twitterImage": "https://framerusercontent.com/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg?width=2040&height=1148",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/the-best-type-is-invisible": {
-    "title": "ゆめ, le rêve en signature — Lys Sama",
-    "description": "Rose fanée, sirène et ゆめ : les symboles qui signent mon univers.",
-    "canonical": "/journal/the-best-type-is-invisible",
-    "ogType": "website",
-    "ogTitle": "ゆめ, le rêve en signature — Lys Sama",
-    "ogDescription": "Rose fanée, sirène et ゆめ : les symboles qui signent mon univers.",
-    "ogImage": "https://framerusercontent.com/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg?width=1537&height=2041",
-    "ogImageLocal": "/assets/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "ゆめ, le rêve en signature — Lys Sama",
-    "twitterDescription": "Rose fanée, sirène et ゆめ : les symboles qui signent mon univers.",
-    "twitterImage": "https://framerusercontent.com/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg?width=1537&height=2041",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/on-saying-no": {
-    "title": "Les galères de créatrice — Lys Sama",
-    "description": "L’humour comme réponse aux galères de la création de contenu.",
-    "canonical": "/journal/on-saying-no",
-    "ogType": "website",
-    "ogTitle": "Les galères de créatrice — Lys Sama",
-    "ogDescription": "L’humour comme réponse aux galères de la création de contenu.",
-    "ogImage": "https://framerusercontent.com/images/k15t4NH13VUuxLJcDCP4aIums.jpg?width=1278&height=1148",
-    "ogImageLocal": "/assets/images/k15t4NH13VUuxLJcDCP4aIums.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Les galères de créatrice — Lys Sama",
-    "twitterDescription": "L’humour comme réponse aux galères de la création de contenu.",
-    "twitterImage": "https://framerusercontent.com/images/k15t4NH13VUuxLJcDCP4aIums.jpg?width=1278&height=1148",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/the-brief-before-the-brief": {
-    "title": "Du droit au contenu — Lys Sama",
-    "description": "Un parcours en droit et en informatique au service de la création de contenu.",
-    "canonical": "/journal/the-brief-before-the-brief",
-    "ogType": "website",
-    "ogTitle": "Du droit au contenu — Lys Sama",
-    "ogDescription": "Un parcours en droit et en informatique au service de la création de contenu.",
-    "ogImage": "https://framerusercontent.com/images/3WFEUak51uY8vHBvH8hhaIvI.jpg?width=901&height=1148",
-    "ogImageLocal": "/assets/images/3WFEUak51uY8vHBvH8hhaIvI.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Du droit au contenu — Lys Sama",
-    "twitterDescription": "Un parcours en droit et en informatique au service de la création de contenu.",
-    "twitterImage": "https://framerusercontent.com/images/3WFEUak51uY8vHBvH8hhaIvI.jpg?width=901&height=1148",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/small-looks-expensive": {
-    "title": "Wini wini, fierté béninoise — Lys Sama",
-    "description": "Les trends locales comme « Wini wini » de Dibi Dobo, et la fierté d’être béninoise.",
-    "canonical": "/journal/small-looks-expensive",
-    "ogType": "website",
-    "ogTitle": "Wini wini, fierté béninoise — Lys Sama",
-    "ogDescription": "Les trends locales comme « Wini wini » de Dibi Dobo, et la fierté d’être béninoise.",
-    "ogImage": "https://framerusercontent.com/images/1I2rFExVypdmLtMAuiNjBMIHg.jpg?width=1632&height=2040",
-    "ogImageLocal": "/assets/images/1I2rFExVypdmLtMAuiNjBMIHg.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Wini wini, fierté béninoise — Lys Sama",
-    "twitterDescription": "Les trends locales comme « Wini wini » de Dibi Dobo, et la fierté d’être béninoise.",
-    "twitterImage": "https://framerusercontent.com/images/1I2rFExVypdmLtMAuiNjBMIHg.jpg?width=1632&height=2040",
-    "robots": "noindex, nofollow"
-  },
-  "/journal/the-founder-is-the-brand": {
-    "title": "Les lysami.e.s — Lys Sama",
-    "description": "Ma communauté, les lysami.e.s, est au cœur de tout ce que je crée.",
-    "canonical": "/journal/the-founder-is-the-brand",
-    "ogType": "website",
-    "ogTitle": "Les lysami.e.s — Lys Sama",
-    "ogDescription": "Ma communauté, les lysami.e.s, est au cœur de tout ce que je crée.",
-    "ogImage": "https://framerusercontent.com/images/2eiFPxAgnGHeZbpcEWbmMREckg.jpg?width=1360&height=2040",
-    "ogImageLocal": "/assets/images/2eiFPxAgnGHeZbpcEWbmMREckg.jpg",
-    "twitterCard": "summary_large_image",
-    "twitterTitle": "Les lysami.e.s — Lys Sama",
-    "twitterDescription": "Ma communauté, les lysami.e.s, est au cœur de tout ce que je crée.",
-    "twitterImage": "https://framerusercontent.com/images/2eiFPxAgnGHeZbpcEWbmMREckg.jpg?width=1360&height=2040",
     "robots": "noindex, nofollow"
   },
   "/privacy-policy": {

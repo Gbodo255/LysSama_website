@@ -7,11 +7,15 @@ const fd = (o) => { const f = new FormData(); for (const [k, v] of Object.entrie
 
 test('champs remplis gardés, pièges vides écartés, objet selon le formulaire', () => {
   const p = formPayload('home', fd({ Name: 'Awa', Email: 'awa@example.com', Budget: '500 000', website: '', message: '' }));
-  assert.equal(p.Name, 'Awa');
+  assert.equal(p.Nom, 'Awa');
   assert.equal(p.Budget, '500 000');
+  assert.equal(p._replyto, 'awa@example.com'); // D-051 : réponse directe à l'expéditeur
   assert.ok(!('website' in p) && !('message' in p));
   assert.match(p._subject, /Nouveau message.*\(home\)/);
-  assert.match(formPayload('newsletter', fd({ Email: 'a@b.c' }))._subject, /newsletter/);
+  const nl = formPayload('newsletter', fd({ Email: 'a@b.c', 'Agreed to terms / privacy': 'on' }));
+  assert.match(nl._subject, /newsletter/);
+  assert.equal(nl['E-mail'], 'a@b.c');
+  assert.equal(nl['Accepte la confidentialité'], 'oui');
 });
 
 test('champ piège rempli : rien à envoyer', () => {

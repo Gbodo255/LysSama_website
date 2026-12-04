@@ -177,18 +177,3 @@ export const bookCall = {
   hiddenTexts: { stepTime: 'Within 24 hours', stepText: "We'll review your submission and send a quick acknowledgment." },
   demo: true,
 };
-
-export const journal = {
-  label: "Du journal",
-  index: 11,
-  heading: 'articles.',
-  viewAll: { label: "Tout voir", href: './journal' },
-  limit: 4,
-  // contenu CMS (collection journal), ordre d'affichage de l'original
-  articles: [
-    { category: "(Carnet de Lys)", title: "Porter les créateurs de Cotonou.", date: '6/15/26', iso: '2026-06-15', slug: 'fewer-projects-more-attention', image: { src: 'https://framerusercontent.com/images/QScxeG0hFA9OqTSpKLf3gz2xrk.jpeg', width: 1501, height: 1047, alt: "Deux invitées posant ensemble au Royal Fashion Event" }, demo: true },
-    { category: "(Avis)", title: "Awards don't build brands.", date: '5/5/26', iso: '2026-05-05', slug: 'awards-dont-build-brands', image: { src: 'https://framerusercontent.com/images/flVP3AWr4maQWn3qiFyeFYgkc.jpeg', width: 904, height: 1200, alt: "Intervenante au micro, assise dans un fauteuil rouge" }, demo: true },
-    { category: "(Coulisses)", title: "Muse au FInAB 2026.", date: '4/3/26', iso: '2026-04-03', slug: 'why-we-quote-fixed', image: { src: 'https://framerusercontent.com/images/ZpxY6EqIMMqzzyJ6gL7tXpVEO5E.jpg', width: 2040, height: 1148, alt: "Lys Sama posant entre deux vidéastes accrédités au FInAB" }, demo: true },
-    { category: "(Univers)", title: "ゆめ, le rêve en signature.", date: '3/20/26', iso: '2026-03-20', slug: 'the-best-type-is-invisible', image: { src: 'https://framerusercontent.com/images/6oZOHgmZZVkcK3G0Wiee0kkF5AI.jpg', width: 1537, height: 2041, alt: "Jeune femme en gilet ajouré violet et jupe en jean dégradé dans un jardin" }, demo: true },
-  ],
-};

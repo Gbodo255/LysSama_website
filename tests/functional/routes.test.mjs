@@ -23,7 +23,10 @@ const relHrefs = (src) => [...src.matchAll(/<a\b[^>]*?\shref="(\.[^"]*)"/g)].map
 const title = (src) => /<title>([^<]*)<\/title>/.exec(src)?.[1].replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&') ?? null;
 const robots = (src) => /<meta name="robots" content="([^"]*)"/.exec(src)?.[1] ?? null;
 
-for (const r of ROUTES) {
+const GONE = (r) => r.startsWith('/journal'); // D-051 : pas d'articles sur le site de Lys Sama → 404
+for (const r of ROUTES.filter(GONE)) test(`page retirée → 404 ${r}`, async () => assert.equal((await get(r)).status, 404));
+
+for (const r of ROUTES.filter((r) => !GONE(r))) {
   test(`statut HTTP ${r}`, async () => {
     const res = await get(r);
     assert.equal(res.status, r === NOT_FOUND ? 404 : 200);

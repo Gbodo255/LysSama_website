@@ -80,6 +80,5 @@ export const awards = {
 export const studioShared = {
   team: { nodeId: 'b8Sr4iAT1', module: 'jvKQE_ghl', variants: { desktop: 'nyB2hDezr', tablet: 'vmZ77DTLy', phone: 'UU2nT8yjn' } },
   clients: { nodeId: 'j5aYpocx_', module: 'jvKQE_ghl', variants: { desktop: 'FsjNXJSJN', tablet: 'kDO0BDS0T', phone: 'uUtPUWNo6' } },
-  journal: { nodeId: 'IG23J3JvE', module: 'pgtQfyOCv', title: "articles.", variants: { desktop: 'w3iaWhFRY', tablet: 'RBcJngtnI', phone: 'nPNyXOlRD' } },
   contact: { nodeId: 'dnCTHsXKw', module: 'n_03H18N2', variants: { desktop: 'k2n70lu6B', tablet: 'fA3TTozUq', phone: 'szTNrZI4n' } },
 };

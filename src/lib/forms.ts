@@ -6,13 +6,20 @@ export type FormState = 'default' | 'incomplete' | 'pending' | 'success' | 'erro
 
 const ENDPOINT = process.env.NEXT_PUBLIC_FORM_ENDPOINT || 'https://formsubmit.co/ajax/melyssa.kekelipro@gmail.com';
 
+// Noms des champs (ceux du modèle) → libellés français dans l'e-mail reçu (D-051).
+const LABELS: Record<string, string> = {
+  Name: 'Nom', Company: 'Marque ou atelier', 'I need help with': 'Service', Pitch: 'Idée', Budget: 'Budget', Start: 'Démarrage', Email: 'E-mail',
+  'Agreed to terms / privacy': 'Accepte la confidentialité', 'Newsletter Consent Checkbox': 'Accepte la confidentialité',
+};
+
 /** Données envoyées : champs remplis sauf pièges ; null si un champ piège est rempli (robot). */
 export function formPayload(formName: string, data: FormData): Record<string, string> | null {
   const out: Record<string, string> = {};
   for (const [k, v] of data) {
     if (typeof v !== 'string') continue;
     if ((HONEYPOTS as readonly string[]).includes(k)) { if (v) return null; continue; }
-    out[k] = v;
+    out[LABELS[k] ?? k] = v === 'on' ? 'oui' : v;
+    if (k === 'Email' && v) out._replyto = v; // « Répondre » dans la boîte de Lys → l'expéditeur (D-051)
   }
   out._subject = formName === 'newsletter' ? 'Nouvelle inscription à la newsletter (site Lys Sama)' : `Nouveau message depuis le site Lys Sama (${formName})`;
   out._template = 'table';

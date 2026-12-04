@@ -7,7 +7,6 @@ export const homeHero = {
   nav: [
     { label: "projets", href: './projects', count: 6 }, // rendu « (6) »
     { label: "À propos", href: './studio' },
-    { label: "Journal", href: './journal' },
   ],
   intro:
     '                      Mira is a studio for founders who care how they’re seen. We turn good work into a presence that earns attention — and closes the gap between who you are and how you look.',

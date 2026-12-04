@@ -63,8 +63,9 @@ test('liens du menu et du footer : href relatifs et cibles de l\'original', asyn
     const links = (root) => h.page.evaluate((r) => [...document.querySelectorAll(`${r} a`)].map((a) => ({ href: a.getAttribute('href'), target: a.getAttribute('target') })), root);
     const nav = await links(NAV), foot = await links(FOOTER);
     const hrefs = (l) => new Set(l.map((x) => x.href));
-    for (const href of ['./', './projects', './studio', './journal', './contact']) assert.ok(hrefs(nav).has(href), `menu : ${href}`);
-    for (const href of ['./', './projects', './studio', './journal', './contact', './privacy-policy', './terms-conditions', './cookie-policy']) assert.ok(hrefs(foot).has(href), `footer : ${href}`);
+    for (const href of ['./', './projects', './studio', './contact']) assert.ok(hrefs(nav).has(href), `menu : ${href}`);
+    assert.ok(!hrefs(nav).has('./journal') && !hrefs(foot).has('./journal'), 'journal retiré (D-051)');
+    for (const href of ['./', './projects', './studio', './contact', './privacy-policy', './terms-conditions', './cookie-policy']) assert.ok(hrefs(foot).has(href), `footer : ${href}`);
     for (const href of ['https://x.com', 'https://instagram.com', 'https://dribbble.com', 'https://behance.com']) {
       for (const [name, l] of [['menu', nav], ['footer', foot]]) {
         const a = l.filter((x) => x.href === href);

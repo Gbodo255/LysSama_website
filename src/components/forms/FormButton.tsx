@@ -17,7 +17,7 @@ export function FormButton({ state, label, name, textColor = TOKEN.white, color 
   const vref = { '--extracted-r6o4lv': 'var(--variable-reference-odJoTSF6e-oYhWrTjTX)', '--framer-link-text-color': 'rgb(0, 153, 255)', '--framer-link-text-decoration': 'underline', '--variable-reference-odJoTSF6e-oYhWrTjTX': textColor };
   const pc = 'var(--extracted-r6o4lv, var(--variable-reference-odJoTSF6e-oYhWrTjTX))';
   const text = (preset: string, presetId: string) => state === 'error'
-    ? <p className={`framer-text framer-styles-preset-${preset}`} data-styles-preset={presetId} dir="auto" style={{ '--framer-text-color': pc } as S}>Error, Try Again</p>
+    ? <p className={`framer-text framer-styles-preset-${preset}`} data-styles-preset={presetId} dir="auto" style={{ '--framer-text-color': pc } as S}>Erreur, réessaie</p>
     : <p className="framer-text framer-styles-preset-k5mxv3" data-styles-preset="JFK15baIL" dir="auto" style={{ '--framer-text-alignment': 'left', '--framer-text-color': pc } as S}>{label}</p>;
   const off = { opacity: 0, scale: 0.9 };
   return (

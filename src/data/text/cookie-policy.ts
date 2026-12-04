@@ -17,7 +17,7 @@ export const T: readonly string[] = [
  "Les pages les plus consultées",
  "Le temps passé sur chaque page",
  "Les liens et boutons les plus cliqués",
- "Les projets et articles les plus lus",
+ "Les projets les plus consultés",
  "Cookies tiers",
  "Quelques services tiers de confiance peuvent déposer des cookies :",
  "L’hébergeur du site, pour son fonctionnement",

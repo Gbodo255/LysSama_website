@@ -16,7 +16,7 @@ export const T: readonly string[] = [
  "Utilisation du site",
  "Usages autorisés",
  "Tu peux utiliser ce site pour :",
- "Découvrir les contenus, lire le journal et en savoir plus sur Lys",
+ "Découvrir les contenus et en savoir plus sur Lys",
  "Proposer une collaboration",
  "T’inscrire à la lettre",
  "Télécharger le media kit quand il est proposé",
