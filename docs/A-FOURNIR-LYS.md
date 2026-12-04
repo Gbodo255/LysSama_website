@@ -1,27 +1,62 @@
-# Éléments à demander à Lys Sama pour finir le site
+# Éléments à fournir pour finir le site Lys Sama
 
-Version de relecture : https://lys-sama.vercel.app (non indexée par les moteurs de recherche).
+Mis à jour le 2026-12-04 d'après le site en ligne (https://lys-sama.vercel.app). Tout peut arriver en vrac (un dossier,
+un document, des messages) : textes en clair, photos et vidéos en qualité d'origine, liens copiés tels quels.
 
-## À valider
-- [ ] Tous les textes (rédigés d'après son dossier public) : ton, tutoiement, citations qui lui sont attribuées
+## 1. Urgent : restes du modèle encore visibles en ligne
+- [ ] **Numéro WhatsApp pro** (+229…) : le lien « WhatsApp pro » (accueil, À propos, contact, projets) appelle encore le numéro américain du modèle. Je le transforme en lien wa.me.
+- [ ] **Lien Facebook** (page ou profil) : l'icône Facebook ne mène nulle part pour l'instant.
+- [ ] **Liens des vidéos** (YouTube ou TikTok) : « Play reel » (accueil) et « Voir la vidéo » (projets FInAB 2026 et Tissus imprimés) ouvrent encore la vidéo du modèle. Il faut : une vidéo de présentation, la vidéo FInAB avec Kisito Kora, la vidéo sur les tissus imprimés.
+- [ ] **Lien du bouton de chaque projet** (6 pages projet) : il mène au site de l'auteur du modèle. Pour chaque projet : le lien à ouvrir (vidéo, publication) ou « pas de bouton ».
+- [ ] **Activer les formulaires** : envoyer un message test depuis le site, puis cliquer le lien d'activation reçu de FormSubmit sur melyssa.kekelipro@gmail.com (sinon les messages et inscriptions n'arrivent pas).
+
+## 2. Textes à valider ou corriger (rédigés d'après son dossier public)
+- [ ] Accroche de l'accueil, bio courte, bio longue (À propos), citation « Ma vision » ; ton et tutoiement.
 - [ ] Positionnement : mode et culture seulement, ou aussi le côté droit / tech ?
-- [ ] Accroche d'accueil, bio courte et bio longue
-- [ ] Adresse e-mail pro : `melyssa.kekelipro@gmail.com` ? (son Linktree affiche « httpsmelyssa… »)
-- [ ] Ce qu'elle préfère garder privé (nom civil, parcours d'études, ville)
+- [ ] **Services** (Contenu mode, Collaborations, Stratégie digitale, Rédaction web) : intitulés, description, ce que chacun comprend.
+- [ ] **Méthode** en 4 étapes (Échange, Idée, Création, Diffusion) et **principes** « Ce qui me guide » (4).
+- [ ] **FAQ** (6 questions et réponses).
+- [ ] **Les 6 projets** (FInAB 2026, Stylistes de Cotonou, Tissus imprimés, Wini wini, Coulisses, ゆめ) : titre, année, période, texte. À corriger au moins : ゆめ affiche « '23 » mais « Depuis 2025 ».
+- [ ] **Temps forts** : les cartes 2 (TikTok, créateurs béninois) et 3 (humour et coulisses, Threads) sont provisoires ; texte, chiffres et photo à valider ou remplacer.
+- [ ] **Réseaux** : confirmer les comptes branchés (X @ErmitePasNette, Instagram @lys__sama, TikTok @lys.sama). Threads est cité dans les textes mais n'a pas d'icône : lien à fournir pour l'ajouter.
+- [ ] Ce qu'elle préfère garder privé (nom civil, parcours d'études, ville).
 
-## À faire dès la mise en ligne
-- [ ] **Activer les formulaires** : envoyer un message test depuis le site, puis cliquer le lien d'activation reçu de FormSubmit sur melyssa.kekelipro@gmail.com (sinon les messages et inscriptions newsletter n'arrivent pas)
+## 3. Chiffres (avec la date du relevé)
+- [ ] À propos « en quelques chiffres » : nombre de comptes TikTok, abonnés Threads, publications sur X, j'aime de la vidéo FInAB.
+- [ ] Accueil : 258 j'aime et 39 commentaires (vidéo FInAB), « 50+ », « 40+ », « 100 % made in Bénin », « 10 jours » : confirmer ou donner les bons.
 
-## À fournir
-- [x] ~~**Logo**~~ : intégré depuis sa charte (hélice + « LYS SAMA »), avec ses couleurs et ses polices
-- [ ] **Police Xunga** : licence **web** (webfont) à acheter chez Huy!Fonts / MyFonts, puis nous envoyer le fichier .woff2 ; en attendant, les titres gardent la police d'origine du site (seul le logo est en Xunga)
-- [ ] Logo en version **SVG d'origine** si elle l'a (on a extrait celui du PDF de sa charte)
-- [ ] **Media kit à jour** : chiffres par plateforme, audience, **tarifs** (les montants du calculateur sont des exemples)
-- [ ] **Services et formules exactes**
-- [ ] **Photos HD** libres de droits, avec les crédits à afficher : accueil, portrait, À propos, une série par projet (6 projets)
-- [ ] **Vidéos** : ses 3 à 5 meilleures vidéos, dont celle du FInAB avec Kisito Kora
-- [ ] **Clients / marques / créateurs** avec qui elle a collaboré, avec logos autorisés
-- [ ] **Témoignages** réels de stylistes ou de marques (nom, rôle, phrase), s'il y en a
-- [ ] Numéro **WhatsApp pro** à afficher (ou seulement le lien)
-- [ ] Réseaux affichés : X, Instagram, TikTok, Facebook, WhatsApp. **Il manque le lien de sa page Facebook et son lien WhatsApp** (wa.me/numéro) ; vérifier X @ErmitePasNette, Instagram @lys__sama, TikTok @lys.sama
-- [ ] Ses réalisations datées, pour la section « Temps forts » : les cartes 2 (TikTok, créateurs béninois) et 3 (humour et coulisses, Threads) sont **provisoires**, à valider ou remplacer (texte, chiffres, photo)
+## 4. Tarifs et media kit
+- [ ] **Tarifs réels** : le calculateur affiche des exemples (formule mensuelle 2 700 000 FCFA/mois ; options vidéo supplémentaire, direction du shooting, textes et légendes…). Donner les vrais montants, ou décider « sur devis » (je masque alors les montants).
+- [ ] **Media kit à jour** (PDF) : à proposer en téléchargement sur le site, ou seulement sur demande ?
+
+## 5. Photos, logos, polices
+- [ ] Confirmer **sur quelles photos figure Lys** (je l'ai reconnue à ses tresses cuivrées et son piercing ; séries FInAB, béret, Ta santé, podcast, plateau vert, jardin) et les **crédits photo** à afficher (photographes).
+- [ ] **Marques et créateurs partenaires** pour la bande « Collaborations » : noms, et logos s'ils sont autorisés.
+- [ ] Logo en **SVG d'origine** si elle l'a (sinon on garde celui extrait de sa charte).
+- [ ] **Police Xunga** : licence web à acheter (Huy!Fonts / MyFonts) et fichier .woff2, si elle veut ses titres en Xunga (sinon on garde la police actuelle, seul le logo est en Xunga).
+- [ ] Facultatif : photo préférée pour l'aperçu quand on partage le lien du site (WhatsApp, Facebook).
+
+## 6. Mentions légales et données personnelles
+- [ ] Nom à afficher comme responsable du site (nom civil ou « Lys Sama »), statut (entreprise individuelle ?), **IFU / RCCM** s'il y en a, ville ou adresse de contact.
+- [ ] Le pied de page affiche « LYS SAMA ® » : la marque est-elle **déposée** (OAPI) ? Sinon je remplace ® par ©.
+- [ ] Prestataires réellement utilisés (la politique de confidentialité cite un service de paiement et un outil d'organisation : lesquels ? ex. Mobile Money, Google Drive), sinon je les retire.
+- [ ] **Statistiques de visites** : en veut-elle ? Si non, je retire de la page Cookies les cookies de mesure d'audience et tiers (le site n'en dépose pas aujourd'hui).
+
+## 7. Newsletter
+- [ ] Mode d'envoi : (a) simple, chaque inscription arrive par e-mail et elle écrit elle-même ses lettres ; (b) outil d'envoi (Brevo, Mailchimp…) : elle crée le compte et me donne la clé de connexion, je branche le formulaire dessus.
+- [ ] Rythme annoncé « de temps en temps » : à garder ou préciser.
+
+## 8. Nom de domaine et mise en ligne finale
+- [ ] **Nom de domaine** souhaité (ex. lyssama.com, lyssama.bj), acheté à son nom ; je donne les réglages DNS et je le branche sur Vercel.
+- [ ] E-mail pro : garder melyssa.kekelipro@gmail.com, ou une adresse sur le domaine (contact@…).
+- [ ] **Feu vert Google** : aujourd'hui toutes les pages sont marquées « noindex » (invisibles sur Google), à lever quand les contenus sont validés.
+- [ ] Sécurité : activer la double authentification sur le compte Vercel (recommandé par Vercel).
+
+## Ce que je corrige moi-même (rien à fournir)
+- Restes en anglais : « the studio. », « let's talk », « legal ».
+- Adresses des pages projet encore nommées d'après le modèle (/projects/gucci…) → noms des vrais projets.
+- Date « Dernière mise à jour » des pages légales au format français.
+
+## Déjà fait
+- [x] Logo, couleurs et polices de sa charte ; photos et vidéo du dossier « Telegram Desktop » placées (D-050).
+- [x] Section articles retirée ; formulaires et newsletter en français, réponse directe à l'expéditeur (D-051).
